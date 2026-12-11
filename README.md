@@ -1,16 +1,18 @@
-## Hi there 👋
+# Elias Hadjab
 
-<!--
-**eliashadjabeh-perso/eliashadjabeh-perso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Administrateur systèmes en Suisse romande, près de 4 ans d'expérience : Microsoft, Active Directory, Citrix et Omnissa.
+À côté, j'exploite mes propres services Linux en production.
 
-Here are some ideas to get you started:
+**Disponible immédiatement** · [Portfolio](https://eliashadjab.com/fr/) · [LinkedIn](https://www.linkedin.com/in/elias-hadjab)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## À voir en premier
+
+**[infra-lab](https://github.com/eliashadjabeh-perso/infra-lab)** : mon laboratoire Linux, avec durcissement, sauvegardes chiffrées et restauration testée à chaque commit.
+
+## Ce que je pratique
+
+- **En entreprise :** Windows Server, Active Directory, Entra ID, Microsoft 365, Intune, Citrix, Omnissa Horizon, FSLogix, vSphere, PowerShell
+- **Dans mes projets :** Linux, Docker, Ansible, CI/CD, PostgreSQL
+- **En préparation :** Kubernetes (CKA), Azure (AZ-104)
+
+*English: systems administrator based in French-speaking Switzerland, available immediately.*
